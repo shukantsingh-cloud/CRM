@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Infinity HVAC</string>
+    <string name="company_full_name">INFINITY HVAC DESIGN SOLUTION</string>
+    <string name="company_tagline">Field Service, Site Survey, Installation &amp; Handover Control</string>
+    <string name="offline_banner_text">Offline Mode — All changes save securely to local SQLite database</string>
+    <string name="role_owner">Owner</string>
+    <string name="role_technician">Technician</string>
+    <string name="role_sales">Sales</string>
+    <string name="sign_in_cta">Sign In</string>
+    <string name="sign_out_cta">Sign Out</string>
+    <string name="back_content_description">Navigate back</string>
+    <string name="emblem_content_description">Infinity HVAC Design Solution Emblem</string>
+</resources>

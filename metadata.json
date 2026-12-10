@@ -1,0 +1,6 @@
+{
+  "name": "Infinity HVAC",
+  "description": "Field service, site survey, installation, commissioning, handover, and operations management app for Infinity HVAC Design Solution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
